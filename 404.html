@@ -35,11 +35,32 @@
     <link rel="apple-touch-icon" href="/tapin-app/apple-touch-icon.png" />
     <link rel="manifest" href="/tapin-app/manifest.json" />
     <style>
-      /* Fill exactly the space the phone gives the app: between Safari's bars in the browser, the whole screen from the
-         home screen. position: fixed + inset 0 avoids the iOS home-screen bug where 100% height stops short of the bottom. */
+      /* In Safari the page sits between Safari's own bars (normal flow, so Safari's toolbar stays plain black).
+         From the home screen, iPhone gives the page a height that stops short of the bottom by the status bar,
+         so the script below sizes the app to the real screen there. */
       html, body { background: #0D0A09; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior: none; }
-      #root { position: fixed; top: 0; bottom: 0; left: 0; right: 0; height: auto; max-width: 480px; margin: 0 auto; }
+      #root { max-width: 480px; margin: 0 auto; background: #0D0A09; }
     </style>
+    <script>
+      // Home-screen app: fill the whole screen (works around iOS sizing the page short by the status bar).
+      (function () {
+        var standalone = function () { return window.navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches); };
+        var fit = function () {
+          if (!standalone()) return;
+          var portrait = window.matchMedia ? matchMedia('(orientation: portrait)').matches : window.innerHeight >= window.innerWidth;
+          var full = portrait ? Math.max(screen.height, screen.width) : Math.min(screen.height, screen.width);
+          var h = Math.max(window.innerHeight, full) + 'px';
+          var root = document.getElementById('root');
+          document.documentElement.style.height = h; document.body.style.height = h;
+          document.documentElement.style.overflow = 'hidden';
+          if (root) root.style.height = h;
+          window.scrollTo(0, 0);
+        };
+        window.addEventListener('scroll', function () { if (standalone() && window.scrollY) window.scrollTo(0, 0); });
+        window.addEventListener('resize', fit); window.addEventListener('orientationchange', function () { setTimeout(fit, 300); });
+        document.addEventListener('DOMContentLoaded', fit); fit();
+      })();
+    </script>
     <script>
       // Get new versions without a manual refresh: when the app comes back to the screen, check for a newer build.
       (function () {
