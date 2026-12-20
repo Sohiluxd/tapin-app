@@ -1,0 +1,3362 @@
+{
+"updated": "2026-12-20",
+"cards": [
+{
+"id": "infinia",
+"bank": "HDFC Bank",
+"name": "Infinia Metal",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#08080A"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main and add-on cards. Priority Pass abroad",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "dinersblack",
+"bank": "HDFC Bank",
+"name": "Diners Club Black Metal",
+"network": "Diners Club",
+"face": [
+"#26262A",
+"#050506"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main and add-on cards",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "regalia",
+"bank": "HDFC Bank",
+"name": "Regalia Gold",
+"network": "Mastercard",
+"face": [
+"#7A6234",
+"#2A2010"
+],
+"dom": {
+"period": "quarter",
+"total": 3
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": {
+"amount": 60000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Domestic visits need ₹60,000 spent the quarter before (from 1 Jul 2026). 6 a year abroad via Priority Pass",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "dcprivilege",
+"bank": "HDFC Bank",
+"name": "Diners Club Privilege",
+"network": "Diners Club",
+"face": [
+"#3A3A44",
+"#121218"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": {
+"amount": 60000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Visits come as vouchers after ₹60,000 spent the quarter before",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "tataneu",
+"bank": "HDFC Bank",
+"name": "Tata Neu Infinity",
+"network": "RuPay",
+"face": [
+"#5A2D7A",
+"#1E0E2A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 4
+},
+"spend": {
+"amount": 50000,
+"window": "quarter"
+},
+"spendUnknown": false,
+"note": "Domestic visits come as vouchers after ₹50,000 spent in the quarter",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "tataneuplus",
+"bank": "HDFC Bank",
+"name": "Tata Neu Plus",
+"network": "RuPay",
+"face": [
+"#6B4A8A",
+"#2A1A3A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "quarter"
+},
+"spendUnknown": false,
+"note": "Voucher after ₹50,000 spent in the quarter",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "millennia",
+"bank": "HDFC Bank",
+"name": "Millennia",
+"network": "Mastercard",
+"face": [
+"#3A4A8A",
+"#141A36"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 100000,
+"window": "quarter"
+},
+"spendUnknown": false,
+"note": "One visit or a ₹1,000 voucher for each quarter you spend ₹1 lakh",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "phonepeultimo",
+"bank": "HDFC Bank",
+"name": "PhonePe Ultimo",
+"network": "Visa",
+"face": [
+"#5F259F",
+"#22093E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "quarter"
+},
+"spendUnknown": false,
+"note": "After ₹75,000 spent in the quarter",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "paytmselect",
+"bank": "HDFC Bank",
+"name": "Paytm Select",
+"network": "Visa",
+"face": [
+"#00296B",
+"#000F2A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": null,
+"spendUnknown": true,
+"note": "8 a year. Check the card page for the spend rule",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "shoppersstopblack",
+"bank": "HDFC Bank",
+"name": "Shoppers Stop Black",
+"network": "Visa",
+"face": [
+"#1E1E22",
+"#050506"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": null,
+"spendUnknown": true,
+"note": "16 domestic and 8 international a year",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "sixerewardsxl",
+"bank": "HDFC Bank",
+"name": "6E Rewards XL IndiGo",
+"network": "Mastercard",
+"face": [
+"#1B2A6B",
+"#0A1030"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": null,
+"spendUnknown": true,
+"note": "8 a year, up to 2 a quarter",
+"source": {
+"label": "Monzy's HDFC card list, read 20 Dec 2026",
+"url": "https://blog.monzy.co/benefits/hdfc-bank-credit-card-lounge-access"
+}
+},
+{
+"id": "pixelgo",
+"bank": "HDFC Bank",
+"name": "Pixel Go",
+"network": "RuPay",
+"face": [
+"#3A6BD8",
+"#14286A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": null,
+"spendUnknown": true,
+"note": "8 a year listed. Check the card page",
+"source": {
+"label": "Monzy's HDFC card list, read 20 Dec 2026",
+"url": "https://blog.monzy.co/benefits/hdfc-bank-credit-card-lounge-access"
+}
+},
+{
+"id": "irctchdfc",
+"bank": "HDFC Bank",
+"name": "IRCTC",
+"network": "RuPay",
+"face": [
+"#1F4E8C",
+"#0A1E3A"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Railway lounges only: 8 a year",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "swiggy",
+"bank": "HDFC Bank",
+"name": "Swiggy",
+"network": "Mastercard",
+"face": [
+"#FC8019",
+"#7A3A08"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "No airport lounge access",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "bizblack",
+"bank": "HDFC Bank",
+"name": "Biz Black Metal",
+"network": "Diners Club",
+"face": [
+"#1C1C20",
+"#040405"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Business card. Unlimited lounges in India and abroad with the card itself, no Priority Pass needed",
+"source": {
+"label": "HDFC Bank's business card pages, read 20 Dec 2026",
+"url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card"
+}
+},
+{
+"id": "bizpower",
+"bank": "HDFC Bank",
+"name": "Biz Power",
+"network": "Visa",
+"face": [
+"#1F3A6B",
+"#0A162E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Business card. From 1 Jul 2026: 2 domestic visits a quarter after ₹75,000 spent the quarter before. 6 a year abroad via Priority Pass",
+"source": {
+"label": "HDFC Bank's business card pages, read 20 Dec 2026",
+"url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card"
+}
+},
+{
+"id": "bizregalia",
+"bank": "HDFC Bank",
+"name": "Business Regalia",
+"network": "Visa",
+"face": [
+"#5C4A2A",
+"#221A0E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": {
+"amount": 100000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Business card. Domestic visits as vouchers after ₹1 lakh spent the quarter before. 6 a year abroad via Priority Pass",
+"source": {
+"label": "HDFC Bank's business card pages, read 20 Dec 2026",
+"url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card"
+}
+},
+{
+"id": "bizgrow",
+"bank": "HDFC Bank",
+"name": "Biz Grow",
+"network": "Visa",
+"face": [
+"#2E5A8A",
+"#102236"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "No lounge access listed",
+"source": {
+"label": "HDFC Bank's business card pages, read 20 Dec 2026",
+"url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card"
+}
+},
+{
+"id": "bizfirst",
+"bank": "HDFC Bank",
+"name": "Biz First",
+"network": "Visa",
+"face": [
+"#3A6A9A",
+"#142A3E"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "No lounge access listed",
+"source": {
+"label": "HDFC Bank's business card pages, read 20 Dec 2026",
+"url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card"
+}
+},
+{
+"id": "regaliafirst",
+"bank": "HDFC Bank",
+"name": "Regalia First",
+"network": "Visa",
+"face": [
+"#6A5A3A",
+"#2A2010"
+],
+"dom": {
+"unknown": true
+},
+"intl": {
+"period": "year",
+"total": 3
+},
+"spend": null,
+"spendUnknown": true,
+"note": "No longer issued",
+"source": {
+"label": "Monzy's HDFC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hdfc-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "axisreserve",
+"bank": "Axis Bank",
+"name": "Reserve",
+"network": "Visa",
+"face": [
+"#1E1E22",
+"#060607"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "12 guest visits a year. Priority Pass no longer opens Indian lounges (28 Aug 2026)",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "magnus",
+"bank": "Axis Bank",
+"name": "Magnus",
+"network": "Mastercard",
+"face": [
+"#4A1E2E",
+"#1A0A10"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "Domestic visits need ₹50,000 in the 3 months before. 4 guest visits a year",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "horizon",
+"bank": "Axis Bank",
+"name": "Horizon",
+"network": "Visa",
+"face": [
+"#1E3A5A",
+"#0A1626"
+],
+"dom": {
+"period": "quarter",
+"total": 8
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "8 a quarter on Visa, 6 on Mastercard. No spend condition for this card",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "axisselect",
+"bank": "Axis Bank",
+"name": "Select",
+"network": "Visa",
+"face": [
+"#3B3B44",
+"#121218"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"unknown": true
+},
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "Priority Pass abroad",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "milesandmore",
+"bank": "Axis Bank",
+"name": "Miles & More",
+"network": "Mastercard",
+"face": [
+"#0A2A5A",
+"#040E22"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "4 a year abroad on World Select",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "axisprivilege",
+"bank": "Axis Bank",
+"name": "Privilege",
+"network": "Visa",
+"face": [
+"#5A4A6A",
+"#201A28"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "axisrewards",
+"bank": "Axis Bank",
+"name": "Rewards",
+"network": "Visa",
+"face": [
+"#7A1E3E",
+"#2A0A16"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "iocpremium",
+"bank": "Axis Bank",
+"name": "IndianOil Premium",
+"network": "Visa",
+"face": [
+"#F37021",
+"#6A2E08"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "ace",
+"bank": "Axis Bank",
+"name": "ACE",
+"network": "Visa",
+"face": [
+"#2A2A3A",
+"#0E0E16"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "4 a year",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "myzone",
+"bank": "Axis Bank",
+"name": "My Zone",
+"network": "Visa",
+"face": [
+"#6A2A8A",
+"#260E34"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prev3months"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "fibe",
+"bank": "Axis Bank",
+"name": "Fibe",
+"network": "RuPay",
+"face": [
+"#2A2A2A",
+"#0A0A0A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": null,
+"spendUnknown": true,
+"note": "",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "flipkart",
+"bank": "Axis Bank",
+"name": "Flipkart",
+"network": "Visa",
+"face": [
+"#2874F0",
+"#0E2E6A"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Lounge access ended 20 Jun 2025",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "airtelaxis",
+"bank": "Axis Bank",
+"name": "Airtel",
+"network": "Mastercard",
+"face": [
+"#E40000",
+"#5A0000"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Lounge access ended 12 Apr 2026",
+"source": {
+"label": "Monzy's Axis lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/axis-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "emeralde",
+"bank": "ICICI Bank",
+"name": "Emeralde",
+"network": "Mastercard",
+"face": [
+"#1E4A3A",
+"#0A1E16"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main cardholder. No spend condition",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "emeraldepvt",
+"bank": "ICICI Bank",
+"name": "Emeralde Private Metal",
+"network": "Mastercard",
+"face": [
+"#1A3A30",
+"#06140F"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main and add-on cards",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "timesblack",
+"bank": "ICICI Bank",
+"name": "Times Black",
+"network": "Visa",
+"face": [
+"#1C1C1E",
+"#050505"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main and add-on cards",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "emiratesemeralde",
+"bank": "ICICI Bank",
+"name": "Emirates Emeralde",
+"network": "Visa",
+"face": [
+"#8A1C24",
+"#2E080C"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "sapphiro",
+"bank": "ICICI Bank",
+"name": "Sapphiro",
+"network": "Visa",
+"face": [
+"#2C3550",
+"#0D1020"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Abroad via Priority Pass, no spend needed",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "adanisignature",
+"bank": "ICICI Bank",
+"name": "Adani One Signature",
+"network": "Visa",
+"face": [
+"#1E3A6A",
+"#0A162A"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "emiratessapphiro",
+"bank": "ICICI Bank",
+"name": "Emirates Sapphiro",
+"network": "Visa",
+"face": [
+"#8A1C24",
+"#2E080C"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "rubyx",
+"bank": "ICICI Bank",
+"name": "Rubyx",
+"network": "Visa",
+"face": [
+"#7A1E2E",
+"#2A0A10"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "adaniplatinum",
+"bank": "ICICI Bank",
+"name": "Adani One Platinum",
+"network": "Visa",
+"face": [
+"#2A4A7A",
+"#0E1A30"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "mmtsignature",
+"bank": "ICICI Bank",
+"name": "MakeMyTrip Signature",
+"network": "Visa",
+"face": [
+"#0A3A7A",
+"#041630"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 1
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Spend rule from 1 Jul 2026",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "mmtmaster",
+"bank": "ICICI Bank",
+"name": "MakeMyTrip",
+"network": "Mastercard",
+"face": [
+"#1A4A8A",
+"#0A1A36"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 1
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "parakramselect",
+"bank": "ICICI Bank",
+"name": "Parakram Select",
+"network": "Visa",
+"face": [
+"#3A4A2A",
+"#141A0E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "coral",
+"bank": "ICICI Bank",
+"name": "Coral",
+"network": "Visa",
+"face": [
+"#B4533A",
+"#4A1E12"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "mmtplatinum",
+"bank": "ICICI Bank",
+"name": "MakeMyTrip Platinum",
+"network": "Visa",
+"face": [
+"#2A5A9A",
+"#0E203A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "parakram",
+"bank": "ICICI Bank",
+"name": "Parakram",
+"network": "Visa",
+"face": [
+"#4A5A3A",
+"#1A2014"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "expressions",
+"bank": "ICICI Bank",
+"name": "Expressions",
+"network": "Visa",
+"face": [
+"#8A3A6A",
+"#30122A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "hpclsupersaver",
+"bank": "ICICI Bank",
+"name": "HPCL Super Saver",
+"network": "Visa",
+"face": [
+"#1E4A8A",
+"#0A1A36"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's ICICI lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/icici-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "sbiprime",
+"bank": "SBI Card",
+"name": "Prime",
+"network": "Visa",
+"face": [
+"#1E3A7A",
+"#0A1630"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 4
+},
+"spend": null,
+"spendUnknown": false,
+"note": "8 a year in India, up to 2 a quarter. Only at listed lounges since 10 Jan 2026",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "sbielite",
+"bank": "SBI Card",
+"name": "Elite",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Abroad via Priority Pass, up to 2 a quarter",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "milesprime",
+"bank": "SBI Card",
+"name": "Miles Prime",
+"network": "Mastercard",
+"face": [
+"#1E3A5A",
+"#0A1626"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 4
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "mileselite",
+"bank": "SBI Card",
+"name": "Miles Elite",
+"network": "Mastercard",
+"face": [
+"#2A2A34",
+"#0A0A10"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "krisflyerapex",
+"bank": "SBI Card",
+"name": "KrisFlyer Apex",
+"network": "Mastercard",
+"face": [
+"#2A2E4A",
+"#0E1020"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 8
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "aurum",
+"bank": "SBI Card",
+"name": "Aurum",
+"network": "Visa",
+"face": [
+"#3A3A3E",
+"#101012"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Abroad via DreamFolks, plus 1 guest visit a quarter",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "sbitataneu",
+"bank": "SBI Card",
+"name": "Tata Neu Infinity",
+"network": "Visa",
+"face": [
+"#5A2D7A",
+"#1E0E2A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "sbitataneuplus",
+"bank": "SBI Card",
+"name": "Tata Neu Plus",
+"network": "Visa",
+"face": [
+"#6B4A8A",
+"#2A1A3A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "indigosbi",
+"bank": "SBI Card",
+"name": "IndiGo",
+"network": "Mastercard",
+"face": [
+"#1B2A6B",
+"#0A1030"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "pulse",
+"bank": "SBI Card",
+"name": "Pulse",
+"network": "Visa",
+"face": [
+"#8A1E3A",
+"#2E0A14"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Priority Pass membership only abroad, visits paid",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "paytmsbi",
+"bank": "SBI Card",
+"name": "Paytm Select",
+"network": "Visa",
+"face": [
+"#00296B",
+"#000F2A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Priority Pass visits are paid",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "irctcpremier",
+"bank": "SBI Card",
+"name": "IRCTC Premier",
+"network": "Visa",
+"face": [
+"#1F4E8C",
+"#0A1E3A"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Railway lounges only: 8 a year",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "sbicashback",
+"bank": "SBI Card",
+"name": "Cashback",
+"network": "Visa",
+"face": [
+"#1E2E4A",
+"#0A101E"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "No lounge access",
+"source": {
+"label": "Monzy's SBI Card lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/sbi-card-lounge-access-credit-cards"
+}
+},
+{
+"id": "solitaire",
+"bank": "Kotak",
+"name": "Solitaire",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Main and add-on cards, 4 guest visits a year",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "whitereserve",
+"bank": "Kotak",
+"name": "White Reserve",
+"network": "Visa",
+"face": [
+"#E8E6E0",
+"#8A8880"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "kotakwhite",
+"bank": "Kotak",
+"name": "White",
+"network": "Visa",
+"face": [
+"#D8D6D0",
+"#8A8880"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 4
+},
+"spend": {
+"amount": 100000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Spend rule covers both (from 1 Apr 2026)",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "zensignature",
+"bank": "Kotak",
+"name": "Zen Signature",
+"network": "Visa",
+"face": [
+"#C24A7A",
+"#4A1A2E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 3
+},
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "airplus",
+"bank": "Kotak",
+"name": "Air+",
+"network": "Visa",
+"face": [
+"#1E4A7A",
+"#0A1A30"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "4 a year, up to 2 a quarter",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "indigokotakxl",
+"bank": "Kotak",
+"name": "IndiGo XL",
+"network": "RuPay",
+"face": [
+"#1B2A6B",
+"#0A1030"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "kotakbiz",
+"bank": "Kotak",
+"name": "Biz",
+"network": "Visa",
+"face": [
+"#ED1C24",
+"#5A0A0E"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Kotak lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/kotak-lounge-access-credit-cards"
+}
+},
+{
+"id": "mayura",
+"bank": "IDFC FIRST",
+"name": "Mayura Metal",
+"network": "Visa",
+"face": [
+"#1F3B3A",
+"#0A1514"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 4
+},
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "One domestic visit a quarter can be a guest",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "ashva",
+"bank": "IDFC FIRST",
+"name": "Ashva Metal",
+"network": "Visa",
+"face": [
+"#5A2E2E",
+"#1E0F0F"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "diamondreserve",
+"bank": "IDFC FIRST",
+"name": "Diamond Reserve",
+"network": "Visa",
+"face": [
+"#3A3E4A",
+"#121418"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "wealth",
+"bank": "IDFC FIRST",
+"name": "Wealth",
+"network": "Visa",
+"face": [
+"#3A3F4A",
+"#14161B"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "Halved on 1 Apr 2026",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "idfcselectcc",
+"bank": "IDFC FIRST",
+"name": "Select",
+"network": "Visa",
+"face": [
+"#7A2A3E",
+"#2E0E16"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "wowblack",
+"bank": "IDFC FIRST",
+"name": "WOW! Black",
+"network": "Mastercard",
+"face": [
+"#1C1C20",
+"#050506"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "idfcprivate",
+"bank": "IDFC FIRST",
+"name": "Private",
+"network": "Visa",
+"face": [
+"#1A1A1E",
+"#050506"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "4 guest visits a year",
+"source": {
+"label": "Monzy's IDFC FIRST lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/idfc-first-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "pioneerheritage",
+"bank": "IndusInd",
+"name": "Pioneer Heritage",
+"network": "Visa",
+"face": [
+"#3A2E1E",
+"#120E08"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "indulge",
+"bank": "IndusInd",
+"name": "Indulge",
+"network": "Visa",
+"face": [
+"#3A2A1E",
+"#140E0A"
+],
+"dom": {
+"period": "quarter",
+"total": 6
+},
+"intl": {
+"period": "quarter",
+"total": 4
+},
+"spend": {
+"amount": 500000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "solitaireindus",
+"bank": "IndusInd",
+"name": "Indus Solitaire",
+"network": "Mastercard",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 4
+},
+"spend": {
+"amount": 500000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "crest",
+"bank": "IndusInd",
+"name": "Crest",
+"network": "Mastercard",
+"face": [
+"#2E2A3A",
+"#0E0C14"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 500000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "celestaindus",
+"bank": "IndusInd",
+"name": "Celesta",
+"network": "Visa",
+"face": [
+"#4A3A2A",
+"#1A140E"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 150000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "pioneerlegacy",
+"bank": "IndusInd",
+"name": "Pioneer Legacy",
+"network": "Visa",
+"face": [
+"#4A2A2A",
+"#1A0E0E"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 150000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "pinnacle",
+"bank": "IndusInd",
+"name": "Pinnacle",
+"network": "Visa",
+"face": [
+"#3A3A44",
+"#121216"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": {
+"amount": 150000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "tiger",
+"bank": "IndusInd",
+"name": "Tiger",
+"network": "Visa",
+"face": [
+"#E08A1E",
+"#5A3208"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "legend",
+"bank": "IndusInd",
+"name": "Legend",
+"network": "Visa",
+"face": [
+"#1A1A1A",
+"#000000"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "Lounge access ended 7 Mar 2025",
+"source": {
+"label": "Monzy's IndusInd lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/indusind-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "yesprivate",
+"bank": "YES Bank",
+"name": "Private",
+"network": "Mastercard",
+"face": [
+"#1E1E22",
+"#060607"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Add-ons included, 12 guest visits a year",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "marquee",
+"bank": "YES Bank",
+"name": "Marquee",
+"network": "Visa",
+"face": [
+"#2A2236",
+"#0E0A14"
+],
+"dom": {
+"period": "quarter",
+"total": 6
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": {
+"amount": 100000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Add-ons included",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "reserv",
+"bank": "YES Bank",
+"name": "Reserv",
+"network": "Visa",
+"face": [
+"#2A3A5A",
+"#0E1424"
+],
+"dom": {
+"period": "quarter",
+"total": 3
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": {
+"amount": 100000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "eliteplus",
+"bank": "YES Bank",
+"name": "Elite+",
+"network": "Visa",
+"face": [
+"#2A4A6A",
+"#0E1A28"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 3
+},
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "wellnessplus",
+"bank": "YES Bank",
+"name": "Wellness Plus",
+"network": "Visa",
+"face": [
+"#2A6A5A",
+"#0E2620"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "yesselect",
+"bank": "YES Bank",
+"name": "Select",
+"network": "Mastercard",
+"face": [
+"#00518F",
+"#001E36"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "byoc",
+"bank": "YES Bank",
+"name": "BYOC",
+"network": "Mastercard",
+"face": [
+"#3A6A9A",
+"#14263A"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "zagg",
+"bank": "YES Bank",
+"name": "Zagg",
+"network": "RuPay",
+"face": [
+"#6A3AD8",
+"#26145A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Not in the quarter the card is issued",
+"source": {
+"label": "Monzy's YES Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/yes-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "worldsafari",
+"bank": "RBL Bank",
+"name": "World Safari",
+"network": "Mastercard",
+"face": [
+"#1E3A6A",
+"#0A162A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 35000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "1 more a quarter abroad after ₹50,000",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "worldplus",
+"bank": "RBL Bank",
+"name": "World Plus",
+"network": "Visa",
+"face": [
+"#2A2A3E",
+"#0E0E16"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"unknown": true
+},
+"spend": {
+"amount": 35000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "worldprime",
+"bank": "RBL Bank",
+"name": "World Prime",
+"network": "Visa",
+"face": [
+"#21409A",
+"#0A163A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 35000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "worldmax",
+"bank": "RBL Bank",
+"name": "World Max",
+"network": "Mastercard",
+"face": [
+"#2A2A44",
+"#0E0E1A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 35000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "6 a year",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "maximaplus",
+"bank": "RBL Bank",
+"name": "Platinum Maxima Plus",
+"network": "Visa",
+"face": [
+"#3A3A4A",
+"#121218"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 35000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "insignia",
+"bank": "RBL Bank",
+"name": "Insignia",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 6
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "lumiere",
+"bank": "RBL Bank",
+"name": "Lumiere",
+"network": "Visa",
+"face": [
+"#3A2E1E",
+"#120E08"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Guests too",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "nova",
+"bank": "RBL Bank",
+"name": "Nova",
+"network": "Visa",
+"face": [
+"#2A2E4A",
+"#0E1020"
+],
+"dom": {
+"period": "year",
+"total": 12
+},
+"intl": {
+"period": "year",
+"total": 12
+},
+"spend": null,
+"spendUnknown": false,
+"note": "4 guest visits abroad",
+"source": {
+"label": "Monzy's RBL lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/rbl-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "amexplat",
+"bank": "American Express",
+"name": "Platinum Travel",
+"network": "Amex",
+"face": [
+"#9A9AA0",
+"#4A4A50"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 100000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "₹70,000 for Oct to Dec 2026, then ₹1 lakh the quarter before. Priority Pass visits are paid",
+"source": {
+"label": "Monzy's Amex lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/amex-lounge-access-credit-cards"
+}
+},
+{
+"id": "amexreserve",
+"bank": "American Express",
+"name": "Platinum Reserve",
+"network": "Amex",
+"face": [
+"#8A8A90",
+"#3A3A40"
+],
+"dom": {
+"period": "quarter",
+"total": 3
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "12 a year, up to 3 a quarter",
+"source": {
+"label": "Monzy's Amex lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/amex-lounge-access-credit-cards"
+}
+},
+{
+"id": "amexplatcharge",
+"bank": "American Express",
+"name": "Platinum (charge card)",
+"network": "Amex",
+"face": [
+"#B0B0B6",
+"#5A5A60"
+],
+"dom": {
+"unknown": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Global Lounge Collection. Applications paused",
+"source": {
+"label": "Monzy's Amex lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/amex-lounge-access-credit-cards"
+}
+},
+{
+"id": "amexmrcc",
+"bank": "American Express",
+"name": "Membership Rewards",
+"network": "Amex",
+"face": [
+"#5A7A8A",
+"#22323A"
+],
+"dom": null,
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "No lounge access",
+"source": {
+"label": "Monzy's Amex lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/amex-lounge-access-credit-cards"
+}
+},
+{
+"id": "hsbcpremier",
+"bank": "HSBC",
+"name": "Premier",
+"network": "Mastercard",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "8 guest visits a year",
+"source": {
+"label": "Monzy's HSBC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hsbc-lounge-access-credit-cards"
+}
+},
+{
+"id": "hsbctaj",
+"bank": "HSBC",
+"name": "Taj",
+"network": "Visa",
+"face": [
+"#3A2A1E",
+"#140E0A"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's HSBC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hsbc-lounge-access-credit-cards"
+}
+},
+{
+"id": "travelone",
+"bank": "HSBC",
+"name": "TravelOne",
+"network": "Mastercard",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "year",
+"total": 6
+},
+"intl": {
+"period": "year",
+"total": 4
+},
+"spend": null,
+"spendUnknown": false,
+"note": "LoungeKey",
+"source": {
+"label": "Monzy's HSBC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hsbc-lounge-access-credit-cards"
+}
+},
+{
+"id": "hsbcrupay",
+"bank": "HSBC",
+"name": "RuPay Cashback",
+"network": "RuPay",
+"face": [
+"#DB0011",
+"#5A0006"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's HSBC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hsbc-lounge-access-credit-cards"
+}
+},
+{
+"id": "liveplus",
+"bank": "HSBC",
+"name": "Live+",
+"network": "Visa",
+"face": [
+"#6B1E1E",
+"#2A0A0A"
+],
+"dom": {
+"period": "year",
+"total": 1
+},
+"intl": {
+"period": "year",
+"total": 1
+},
+"spend": null,
+"spendUnknown": false,
+"note": "2 a year in India, one every 6 months (from 26 Jul 2026)",
+"source": {
+"label": "Monzy's HSBC lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/hsbc-lounge-access-credit-cards"
+}
+},
+{
+"id": "scultimate",
+"bank": "Standard Chartered",
+"name": "Ultimate",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Abroad: Priority Pass, 1 a month after ₹20,000 spent the month before",
+"source": {
+"label": "Standard Chartered's card pages, read 20 Dec 2026",
+"url": "https://sc.com/in/credit-cards"
+}
+},
+{
+"id": "scemt",
+"bank": "Standard Chartered",
+"name": "EaseMyTrip",
+"network": "Visa",
+"face": [
+"#0A6AAA",
+"#042A44"
+],
+"dom": {
+"period": "year",
+"total": 2
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "International access ended 15 Oct 2024",
+"source": {
+"label": "Standard Chartered's card pages, read 20 Dec 2026",
+"url": "https://sc.com/in/credit-cards"
+}
+},
+{
+"id": "screwards",
+"bank": "Standard Chartered",
+"name": "Rewards",
+"network": "Visa",
+"face": [
+"#0072AA",
+"#002A40"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Standard Chartered's card pages, read 20 Dec 2026",
+"url": "https://sc.com/in/credit-cards"
+}
+},
+{
+"id": "zenithplus",
+"bank": "AU Small Finance",
+"name": "Zenith+",
+"network": "Visa",
+"face": [
+"#2A2A2E",
+"#0A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": {
+"period": "quarter",
+"total": 4
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "zenith",
+"bank": "AU Small Finance",
+"name": "Zenith",
+"network": "Visa",
+"face": [
+"#3A2E2A",
+"#14100E"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "quarter",
+"total": 2
+},
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "vetta",
+"bank": "AU Small Finance",
+"name": "Vetta",
+"network": "Visa",
+"face": [
+"#6D2077",
+"#28082C"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": {
+"period": "quarter",
+"total": 1
+},
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "xciteace",
+"bank": "AU Small Finance",
+"name": "Xcite Ace",
+"network": "Visa",
+"face": [
+"#EC6608",
+"#5A2402"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Also 8 railway visits a year",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "ixigo",
+"bank": "AU Small Finance",
+"name": "ixigo",
+"network": "RuPay",
+"face": [
+"#3A2A5A",
+"#140E22"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 1
+},
+"spend": {
+"amount": 50000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "ananta",
+"bank": "AU Small Finance",
+"name": "Ananta",
+"network": "Visa",
+"face": [
+"#4A2A5A",
+"#1A0E22"
+],
+"dom": {
+"period": "quarter",
+"total": 4
+},
+"intl": null,
+"spend": null,
+"spendUnknown": false,
+"note": "After a ₹5,000 flight booked through AU Rewardz",
+"source": {
+"label": "Monzy's AU Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/au-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "scapia",
+"bank": "Federal Bank",
+"name": "Scapia",
+"network": "Visa",
+"face": [
+"#5A3AD8",
+"#1E1450"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevmonth"
+},
+"spendUnknown": false,
+"note": "After ₹20,000 spent the month before. Cardholder only",
+"source": {
+"label": "Monzy's Federal Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/federal-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "celestafed",
+"bank": "Federal Bank",
+"name": "Celesta",
+"network": "Visa",
+"face": [
+"#2A3A5A",
+"#0E1424"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": {
+"amount": 60000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "International visits need no spend",
+"source": {
+"label": "Monzy's Federal Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/federal-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "imperio",
+"bank": "Federal Bank",
+"name": "Imperio",
+"network": "Visa",
+"face": [
+"#3A2A4A",
+"#140E1A"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": null,
+"spend": {
+"amount": 40000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Federal Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/federal-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "signet",
+"bank": "Federal Bank",
+"name": "Signet",
+"network": "Visa",
+"face": [
+"#003E7E",
+"#00162E"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Federal Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/federal-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "eterna",
+"bank": "Bank of Baroda",
+"name": "Eterna",
+"network": "Visa",
+"face": [
+"#1E2A4A",
+"#0A0E1A"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "Raised from ₹40,000 on 1 Oct 2026",
+"source": {
+"label": "Monzy's BOBCARD lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/bobcard-lounge-access-credit-cards"
+}
+},
+{
+"id": "tiara",
+"bank": "Bank of Baroda",
+"name": "Tiara",
+"network": "RuPay",
+"face": [
+"#4A2A3A",
+"#1A0E14"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": null,
+"spend": {
+"amount": 75000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's BOBCARD lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/bobcard-lounge-access-credit-cards"
+}
+},
+{
+"id": "bobpremier",
+"bank": "Bank of Baroda",
+"name": "Premier",
+"network": "Visa",
+"face": [
+"#F15A29",
+"#5A1E08"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's BOBCARD lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/bobcard-lounge-access-credit-cards"
+}
+},
+{
+"id": "hpclenergie",
+"bank": "Bank of Baroda",
+"name": "HPCL Energie",
+"network": "RuPay",
+"face": [
+"#1E4A8A",
+"#0A1A36"
+],
+"dom": {
+"period": "quarter",
+"total": 1
+},
+"intl": null,
+"spend": {
+"amount": 20000,
+"window": "prevquarter"
+},
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's BOBCARD lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/bobcard-lounge-access-credit-cards"
+}
+},
+{
+"id": "nexteria",
+"bank": "Union Bank",
+"name": "Nexteria",
+"network": "RuPay",
+"face": [
+"#1E1E22",
+"#060607"
+],
+"dom": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"intl": {
+"period": "year",
+"total": 0,
+"unlimited": true
+},
+"spend": null,
+"spendUnknown": false,
+"note": "Plus 2 family visits a quarter",
+"source": {
+"label": "Monzy's Union Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/union-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "unicorn",
+"bank": "Union Bank",
+"name": "Unicorn",
+"network": "RuPay",
+"face": [
+"#3A2A5A",
+"#140E22"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "8 a year",
+"source": {
+"label": "Monzy's Union Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/union-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "divaa",
+"bank": "Union Bank",
+"name": "Divaa",
+"network": "RuPay",
+"face": [
+"#8A2A5A",
+"#300E20"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Union Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/union-bank-lounge-access-credit-cards"
+}
+},
+{
+"id": "unionselect",
+"bank": "Union Bank",
+"name": "RuPay Select",
+"network": "RuPay",
+"face": [
+"#E31E24",
+"#5A0A0C"
+],
+"dom": {
+"period": "quarter",
+"total": 2
+},
+"intl": {
+"period": "year",
+"total": 2
+},
+"spend": null,
+"spendUnknown": false,
+"note": "",
+"source": {
+"label": "Monzy's Union Bank lounge list, read 20 Dec 2026",
+"url": "https://monzy.co/cards/union-bank-lounge-access-credit-cards"
+}
+}
+]
+}

@@ -1,0 +1,20 @@
+# Every Monday 06:17 IST: re-read the pages behind the card list. Opens an issue when lounge rules may have changed.
+name: Check card lounge rules
+on:
+  schedule: [{ cron: '47 0 * * 1' }]
+  workflow_dispatch: {}
+permissions: { contents: write, issues: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 catalogue/check_cards.py
+      - name: Save what was seen
+        run: |
+          git config user.name "TapIn card checker"; git config user.email "actions@users.noreply.github.com"
+          git add catalogue/watch.json && git commit -qm "Card rules checked $(date +%F)" && git push || echo "Nothing new"
+      - name: Open an issue if anything changed
+        if: hashFiles('catalogue/report.md') != ''
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh issue create --title "Card lounge rules may have changed ($(date +%F))" --body-file catalogue/report.md
